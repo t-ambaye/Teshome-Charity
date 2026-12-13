@@ -6,8 +6,8 @@ window.SITE = {
   donationsOpen: false, // change to true ONLY after registration + payments are confirmed
   donationUrl: "",      // hosted checkout link (must start with https://)
   registration: { "Legal name": "Teshome Charity Foundation", "State of registration": "texas", "State registration number": "0805746361", "Date registered": "", "IRS status": "", "EIN": "" },
-  photos: { hero: "", health: "", education: "" }, // e.g. "images/clinic.jpg"
-  photoAlt: { hero: "", health: "", education: "" },
+  photos: { hero: "IMG_2281.jpeg", health: "IMG_2282.jpeg", education: "IMG_2278.jpeg" }, // e.g. "images/clinic.jpg"
+  photoAlt: { hero: "Our work in Ethiopia", health: "Healthcare support", education: "Education support" },
   goals:   [ // goal and raised are US dollars; 0 = not yet announced
     { name: "Hospital equipment and medical supplies", goal: 0, raised: 0 },
     { name: "School books and classroom supplies", goal: 0, raised: 0 } ],
