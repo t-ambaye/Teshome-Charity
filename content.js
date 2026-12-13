@@ -1,6 +1,6 @@
 // EDIT THIS FILE to update the site. Keep the quotes and commas. Leave "" if unknown.
 window.SITE = {
-  email: "",            // public contact email
+  email: "tambaye@sbcglobal.net",            // public contact email
   mailingAddress: "",
   formEndpoint: "",     // optional form service URL, e.g. from Formspree
   donationsOpen: false, // change to true ONLY after registration + payments are confirmed
